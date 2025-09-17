@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cube — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Cube — Tools & Calculator</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="calculator.html">Scientific Calculator</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome</h2>
+      <p>Small collection of web tools. Click <a href="calculator.html">Scientific Calculator</a> to open the calculator.</p>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>Scientific Calculator</h3>
+        <p>Trigonometry, logs, exponent, factorial, constants (π, e), percent, memory and more.</p>
+        <p><a href="calculator.html" class="btn">Open Calculator</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Cube — Your web tools</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

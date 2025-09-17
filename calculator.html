@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cube — Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Cube — Scientific Calculator</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="calc-wrapper">
+      <div class="calc">
+        <div class="screen">
+          <div class="top">
+            <div class="mode">Angle:
+              <select id="angleMode">
+                <option value="deg">Deg</option>
+                <option value="rad">Rad</option>
+              </select>
+            </div>
+            <div class="memory">M: <span id="memValue">0</span></div>
+          </div>
+          <div id="expression" class="expr">&nbsp;</div>
+          <div id="result" class="result">0</div>
+        </div>
+
+        <div class="keys">
+          <!-- row1 -->
+          <button class="k func" onclick="press('MC')">MC</button>
+          <button class="k func" onclick="press('MR')">MR</button>
+          <button class="k func" onclick="press('M+')">M+</button>
+          <button class="k func" onclick="press('M-')">M-</button>
+          <button class="k op" onclick="clearAll()">C</button>
+
+          <!-- row2 -->
+          <button class="k func" onclick="press('(')">(</button>
+          <button class="k func" onclick="press(')')">)</button>
+          <button class="k func" onclick="press('pi')">π</button>
+          <button class="k func" onclick="press('e')">e</button>
+          <button class="k op" onclick="backspace()">DEL</button>
+
+          <!-- row3 -->
+          <button class="k func" onclick="press('sin(')">sin</button>
+          <button class="k func" onclick="press('cos(')">cos</button>
+          <button class="k func" onclick="press('tan(')">tan</button>
+          <button class="k func" onclick="press('ln(')">ln</button>
+          <button class="k func" onclick="press('log(')">log</button>
+
+          <!-- row4 -->
+          <button class="k" onclick="press('7')">7</button>
+          <button class="k" onclick="press('8')">8</button>
+          <button class="k" onclick="press('9')">9</button>
+          <button class="k op" onclick="press('^')">^</button>
+          <button class="k func" onclick="press('sqrt(')">√</button>
+
+          <!-- row5 -->
+          <button class="k" onclick="press('4')">4</button>
+          <button class="k" onclick="press('5')">5</button>
+          <button class="k" onclick="press('6')">6</button>
+          <button class="k op" onclick="press('*')">×</button>
+          <button class="k func" onclick="press('fact(')">n!</button>
+
+          <!-- row6 -->
+          <button class="k" onclick="press('1')">1</button>
+          <button class="k" onclick="press('2')">2</button>
+          <button class="k" onclick="press('3')">3</button>
+          <button class="k op" onclick="press('-')">−</button>
+          <button class="k func" onclick="press('%')">%</button>
+
+          <!-- row7 -->
+          <button class="k wide" onclick="press('0')">0</button>
+          <button class="k" onclick="press('.')">.</button>
+          <button class="k op" onclick="press('/')">÷</button>
+          <button class="k op equal" onclick="compute()">=</button>
+        </div>
+
+        <div class="hint">Keyboard supported: numbers, +-*/(). Press Enter for =, Backspace to delete.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year2"></span> Cube — Scientific Calculator</small>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
